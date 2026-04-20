@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Management Courses | Riya's Education</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Unique additions for Courses Page layout */
+    body { background-color: var(--bg-color); }
+    
+    .courses-header {
+      position: relative;
+      padding: 180px 0 100px;
+      overflow: hidden;
+    }
+    .header-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: minMax(200px, auto);
+      gap: 24px;
+    }
+    @media(max-width: 900px) {
+      .bento-grid { grid-template-columns: 1fr; }
+      .bento-wide, .bento-tall, .bento-feature[style*="grid-column"] { grid-column: span 1 !important; grid-row: span 1 !important; }
+    }
+    .bento-feature {
+      background: var(--white);
+      border-radius: var(--border-radius);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border-top: 4px solid var(--accent);
+      position: relative;
+      overflow: hidden;
+    }
+    .bento-feature::before {
+      content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.03), transparent); opacity: 0; transition: var(--transition);
+    }
+    .bento-feature:hover::before { opacity: 1; }
+    .bento-feature:hover {
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+      transform: translateY(-5px);
+    }
+    .bento-wide { grid-column: span 2; border-top-color: var(--primary); }
+    .bento-tall { grid-row: span 2; border-top-color: var(--gold); }
+    
+    .timeline-modern {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline-modern::before {
+      content: ''; position: absolute; left: 40px; top: 0; bottom: 0; width: 4px; background: rgba(225, 29, 72, 0.1);
+      border-radius: 4px;
+    }
+    .timeline-item {
+      display: flex; gap: 40px; align-items: flex-start;
+      margin-left: 20px;
+    }
+    @media(max-width: 600px) {
+      .timeline-modern::before { left: 20px; }
+      .timeline-item { margin-left: 0; gap: 20px; }
+    }
+    .timeline-icon {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--accent); color: white; display: flex; align-items: center; justify-content: center;
+      font-size: 18px; z-index: 1; flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(225,29,72,0.4);
+    }
+    .timeline-content {
+      background: var(--white); padding: 30px; border-radius: var(--border-radius);
+      box-shadow: var(--shadow-sm); transition: var(--transition); flex-grow: 1;
+      border-left: 4px solid var(--accent);
+    }
+    .timeline-item:hover .timeline-content { transform: translateX(10px); box-shadow: var(--shadow-lg), var(--shadow-glow); }
+
+    .split-enroll {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+    }
+    @media(max-width: 900px) {
+      .split-enroll { grid-template-columns: 1fr; }
+    }
+    .enroll-img { width: 100%; border-radius: var(--border-radius); box-shadow: var(--shadow-lg); transition: transform 0.4s ease; }
+    .enroll-img:hover { transform: scale(1.02); }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="#enroll" class="btn btn-primary" style="padding: 10px 24px;">Enroll Now</a>
+      </div>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <button class="close-btn"><i class="fas fa-times"></i></button>
+    <div class="nav-links" style="display: flex;">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms & Pricing</a>
+      <a href="amenities.html">Amenities</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="#enroll" class="btn btn-primary" style="margin-top: 16px;">Enroll Now</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="courses-header">
+    <div class="bg-shape bg-shape-1" style="background: var(--gold); top: -20%;"></div>
+    <div class="bg-shape bg-shape-3" style="left: 70%;"></div>
+    
+    <div class="container header-content">
+      <span class="section-label zoom-in">Professional Education Division</span>
+      <h1 class="fade-in-up" style="font-size: 72px; margin-bottom: 24px;">Shape the Future of <span class="gradient-text">Hospitality</span></h1>
+      <p class="fade-in-up" style="animation-delay: 0.2s; font-size: 20px; color: var(--text-light); margin-bottom: 40px; line-height: 1.6;">
+        Industry-certified Hotel Management courses designed for real-world careers. Live in absolute comfort while mastering the skills needed globally.
+      </p>
+      <div class="fade-in-up" style="display: flex; gap: 16px; justify-content: center; animation-delay: 0.4s;">
+        <a href="#enroll" class="btn btn-primary" style="font-size: 18px; padding: 16px 32px;">Enroll Now</a>
+        <a href="#programs" class="btn btn-secondary" style="font-size: 18px; padding: 16px 32px;"><i class="fas fa-search"></i> View Programs</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Animated Ticker -->
+  <div class="ticker-wrap" style="background: var(--white); box-shadow: var(--shadow-sm); border-top: 1px solid rgba(0,0,0,0.05); border-bottom: 1px solid rgba(0,0,0,0.05);">
+    <div class="ticker" style="color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">
+      100% Placement Support &nbsp;&bull;&nbsp; Industry Certified &nbsp;&bull;&nbsp; Expert Faculty &nbsp;&bull;&nbsp; Flexible Batches &nbsp;&bull;&nbsp; Hands-on Training &nbsp;&bull;&nbsp; 100% Placement Support &nbsp;&bull;&nbsp; Industry Certified &nbsp;&bull;&nbsp; Expert Faculty &nbsp;&bull;&nbsp; Flexible Batches &nbsp;&bull;&nbsp; Hands-on Training
+    </div>
+  </div>
+
+  <!-- Why Us Bento Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom: 60px;">
+        <span class="section-label">Why Choose Us</span>
+        <h2 class="section-title">The Riya's Advantage</h2>
+        <p class="section-subtitle">Experience education built differently, integrated with premium living spaces.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Feature 1: Dark Mode Wide Card -->
+        <div class="bento-feature bento-wide fade-in-left" style="background: #0F172A; color: white; border-top: none;">
+          <div class="bg-shape bg-shape-3" style="top: -20%; right: -20%; width: 250px; height: 250px; background: rgba(225,29,72,0.6); filter: blur(70px); z-index: 0;"></div>
+          <div style="position: relative; z-index: 1;">
+            <i class="fas fa-trophy" style="font-size: 40px; color: var(--gold); margin-bottom: 24px;"></i>
+            <h3 style="margin-bottom: 16px; font-size: 26px; color: white;">Industry Certified Curriculum</h3>
+            <p style="color: #94A3B8; font-size: 16px; line-height: 1.6;">Our courses are mapped to the exact skill requirements of the world's leading 5-star hotel chains. You learn both the theoretical frameworks and the practical software systems actually used globally today.</p>
+          </div>
+        </div>
+        
+        <!-- Feature 2: Vibrant Accent Card -->
+        <div class="bento-feature fade-in-right" style="background: linear-gradient(135deg, var(--accent), #f43f5e); color: white; border-top: none; display: flex; flex-direction: column; justify-content: center;">
+          <i class="fas fa-briefcase" style="font-size: 40px; color: white; margin-bottom: 24px;"></i>
+          <h3 style="margin-bottom: 16px; font-size: 22px; color: white;">100% Placement</h3>
+          <p style="color: rgba(255,255,255,0.9); font-size: 15px;">Dedicated career cell focusing on luxury hospitality brands and cruise lines.</p>
+        </div>
+
+        <!-- Feature 3: Tall Image Card with Overlay -->
+        <div class="bento-feature bento-tall fade-in-left" style="padding: 0; border-top: none; background: transparent; animation-delay: 0.2s;">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Training" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top:0; left:0; z-index: 0;">
+          <div style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(to top, rgba(15,23,42,0.95), transparent 70%); z-index: 1;"></div>
+          <div style="position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding: 40px;">
+            <i class="fas fa-chalkboard-teacher" style="font-size: 32px; color: var(--gold); margin-bottom: 16px;"></i>
+            <h3 style="margin-bottom: 12px; font-size: 22px; color: white;">Expert Faculty</h3>
+            <p style="color: #CBD5E1; font-size: 15px;">Learn directly from general managers with decades of premium sector experience.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4: Light Mode Card with Watermark -->
+        <div class="bento-feature fade-in-right" style="grid-column: span 3; border-top: 4px solid #10B981; background: var(--white); animation-delay: 0.3s;">
+          <i class="fas fa-globe-americas" style="position: absolute; right: -20px; bottom: -40px; font-size: 200px; color: rgba(16, 185, 129, 0.05); z-index: 0;"></i>
+          <div style="position: relative; z-index: 1;">
+            <i class="fas fa-network-wired" style="font-size: 40px; color: #10B981; margin-bottom: 24px;"></i>
+            <h3 style="margin-bottom: 16px; font-size: 26px;">Global Network</h3>
+            <p style="color: var(--text-light); font-size: 16px; line-height: 1.6; max-width: 85%;">Graduating from Riya's puts you into an elite alumni network operating internationally. We host regular seminar events from global leaders straight to our campus.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Modern Cards -->
+  <section id="programs" class="section">
+    <div class="container" style="max-width: 1200px;">
+      <div class="text-center fade-in-up" style="margin-bottom: 60px;">
+        <span class="section-label">Academic Programs</span>
+        <h2 class="section-title">Find Your Perfect Course</h2>
+        <p class="section-subtitle">Transform your passion for hospitality into a worldwide career.</p>
+      </div>
+
+      <div class="course-grid">
+        <!-- Course 1 -->
+        <div class="course-modern-card zoom-in">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1556740714-a8395b3bf30f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hotel Management">
+            <div class="img-overlay"></div>
+            <div class="badge">Most Popular</div>
+            <div class="price-badge">₹45,000 / yr</div>
+          </div>
+          <div class="content">
+            <h3>Diploma in Hotel Management</h3>
+            <div class="reviews">
+              <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+              <span>4.8 (120 Reviews)</span>
+            </div>
+            <div class="course-meta">
+              <span><i class="far fa-clock"></i> 1 Year</span>
+              <span><i class="far fa-calendar-alt"></i> Sep 2026</span>
+            </div>
+            <p class="course-desc">Complete curriculum covering Front Office, F&B Service, Housekeeping, and Culinary Operations. Best for freshers aiming for global careers.</p>
+            <a href="#enroll" class="btn btn-secondary">View Program &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="course-modern-card zoom-in" style="animation-delay: 0.2s">
+          <div class="img-wrap">
+            <img src="https://www.fbmgmt.com/wp-content/uploads/2025/07/Artboard-1_2@4x-scaled.png" alt="F&B Management">
+            <div class="img-overlay"></div>
+            <div class="badge" style="background: var(--gold);">High Demand</div>
+            <div class="price-badge">₹22,000</div>
+          </div>
+          <div class="content">
+            <h3>Certificate in F&B Management</h3>
+            <div class="reviews">
+              <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span>
+              <span>4.6 (85 Reviews)</span>
+            </div>
+            <div class="course-meta">
+              <span><i class="far fa-clock"></i> 6 Months</span>
+              <span><i class="far fa-calendar-alt"></i> Oct 2026</span>
+            </div>
+            <p class="course-desc">Master restaurant management, menu planning, costing, and mixology. Ideal for aspiring F&B managers and entrepreneurs.</p>
+            <a href="#enroll" class="btn btn-secondary">View Program &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="course-modern-card zoom-in" style="animation-delay: 0.4s">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Front Office">
+            <div class="img-overlay"></div>
+            <div class="badge" style="background: var(--accent);">Short Course</div>
+            <div class="price-badge">₹12,000</div>
+          </div>
+          <div class="content">
+            <h3>Front Office Operations</h3>
+            <div class="reviews">
+              <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+              <span>4.7 (64 Reviews)</span>
+            </div>
+            <div class="course-meta">
+              <span><i class="far fa-clock"></i> 3 Months</span>
+              <span><i class="far fa-calendar-alt"></i> Nov 2026</span>
+            </div>
+            <p class="course-desc">Quick mastery in PMS software, check-in out flows, effective communication, and guest relations to jump-start your hospitality career.</p>
+            <a href="#enroll" class="btn btn-secondary">View Program &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey Timeline -->
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom: 60px;">
+        <span class="section-label">Your Path to Success</span>
+        <h2 class="section-title">The Curriculum Journey</h2>
+      </div>
+      
+      <div class="timeline-modern">
+        <div class="timeline-item fade-in-up">
+          <div class="timeline-icon"><i class="fas fa-user-plus"></i></div>
+          <div class="timeline-content">
+            <h3 style="margin-bottom: 8px;">1. Application & Enrollment</h3>
+            <p style="color: var(--text-light);">Submit your details, interview with our admissions team, and secure your spot in our integrated living-learning environment.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in-up" style="animation-delay: 0.1s;">
+          <div class="timeline-icon" style="background: var(--gold);"><i class="fas fa-book-open"></i></div>
+          <div class="timeline-content" style="border-left-color: var(--gold);">
+            <h3 style="margin-bottom: 8px;">2. Foundation Modules</h3>
+            <p style="color: var(--text-light);">Spend the first intensive months mastering the absolute basics: hospitality etiquette, safety, and intro to cross-departmental operations.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in-up" style="animation-delay: 0.2s;">
+          <div class="timeline-icon" style="background: #8B5CF6;"><i class="fas fa-star"></i></div>
+          <div class="timeline-content" style="border-left-color: #8B5CF6;">
+            <h3 style="margin-bottom: 8px;">3. Specialization & Labs</h3>
+            <p style="color: var(--text-light);">Transition to hands-on practical labs. Gain deep mastery over your chosen niche—be it culinary arts, mixology, or front-desk management.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in-up" style="animation-delay: 0.3s;">
+          <div class="timeline-icon" style="background: var(--primary);"><i class="fas fa-briefcase"></i></div>
+          <div class="timeline-content" style="border-left-color: var(--primary);">
+            <h3 style="margin-bottom: 8px;">4. Internships & Placement</h3>
+            <p style="color: var(--text-light);">Execute what you've learned. We set up 100% assured placement interviews and secure your initial trajectory in premium hotel chains.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Placement Stats -->
+  <section class="section" style="background: var(--primary); color: white; position: relative;">
+    <div class="bg-shape bg-shape-3" style="left: 10%; opacity: 0.3;"></div>
+    <div class="container text-center" style="position: relative; z-index: 2;">
+      <h2 class="fade-in-up" style="color: white; margin-bottom: 40px; font-size: 40px;">Consistently Delivering Results</h2>
+      <div class="counter-grid">
+        <div class="fade-in-up">
+          <div class="counter-val" style="color: var(--accent); font-size: 64px;" data-target="95" data-plus="false">0</div>
+          <p style="font-weight: 500; font-size: 20px; color: #E2E8F0;">% Placement Rate</p>
+        </div>
+        <div class="fade-in-up" style="animation-delay: 0.2s;">
+          <div class="counter-val" style="color: var(--gold); font-size: 64px;" data-target="50" data-plus="true">0</div>
+          <p style="font-weight: 500; font-size: 20px; color: #E2E8F0;">Hotel Partners</p>
+        </div>
+        <div class="fade-in-up" style="animation-delay: 0.4s;">
+          <div class="counter-val" style="color: #10B981; font-size: 64px;" data-target="200" data-plus="true">0</div>
+          <p style="font-weight: 500; font-size: 20px; color: #E2E8F0;">Alumni working globally</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enrollment Split Form -->
+  <section id="enroll" class="section">
+    <div class="container">
+      <div class="split-enroll">
+        <div class="fade-in-left">
+          <img src="https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Students learning" class="enroll-img">
+        </div>
+        
+        <div class="zen-card fade-in-right" style="background: var(--white); box-shadow: var(--shadow-sm); padding: 50px;">
+          <div style="margin-bottom: 40px;">
+            <h2 style="font-size: 32px; margin-bottom: 12px;">Start Your Hospitality Journey</h2>
+            <p style="color: var(--text-light); line-height: 1.6;">Leave your details below and our academic council will reach out to schedule an advisory call.</p>
+          </div>
+
+          <form action="#" method="POST" novalidate>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Full Name *</label>
+                <input type="text" class="form-control" required placeholder="John Doe">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Email Address *</label>
+                <input type="email" class="form-control" required placeholder="john@example.com">
+              </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Phone Number *</label>
+                <input type="tel" class="form-control" required placeholder="+91 XXXXX XXXXX">
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Date of Birth</label>
+                <input type="date" class="form-control" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Select Course Program *</label>
+              <select class="form-control" required>
+                <option value="">-- Choose Course --</option>
+                <option value="diploma">Diploma in Hotel Management</option>
+                <option value="fnb">Certificate in F&B Management</option>
+                <option value="frontoffice">Short Course: Front Office</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Queries / Message</label>
+              <textarea class="form-control" rows="3" placeholder="Any specific questions regarding curriculum or intake?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 18px; padding: 18px; margin-top: 10px;">Submit Application</button>
+            <p style="text-align: center; margin-top: 16px; font-size: 13px; color: var(--text-light);">Our admission team aims to verify all applications within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+     <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel</div>
+          <p>Premium living spaces designed for comfort, security, and community. Experience the best in class accommodation.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Pricing</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html">Hotel Management</a></li>
+            <li><a href="courses.html">Diploma Courses</a></li>
+            <li><a href="courses.html">Short Term Certifications</a></li>
+            <li><a href="courses.html">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Education Hub, Tech City, State - 400001</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> info@Riya'shostel.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Riya's Hostel. Designed with ❤️ for Riya's Hostel.
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="wa-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

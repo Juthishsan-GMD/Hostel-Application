@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amenities | Riya's Hostel</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-hero">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="amenities.html" class="active">Amenities</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="rooms.html" class="btn btn-primary" style="padding: 10px 24px;">Book Now</a>
+      </div>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <button class="close-btn"><i class="fas fa-times"></i></button>
+    <div class="nav-links" style="display: flex;">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms & Pricing</a>
+      <a href="amenities.html">Amenities</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <header class="page-hero" style="position: relative; overflow: hidden;">
+    <div class="bg-shape bg-shape-1" style="background: var(--gold); top: -20%; opacity: 0.4;"></div>
+    <div class="bg-shape bg-shape-3" style="left: 70%; opacity: 0.4;"></div>
+    <div class="container fade-in-up" style="position: relative; z-index: 2;">
+      <h1 style="font-size: 64px;"><span class="gradient-text">World-Class</span> Amenities</h1>
+      <div class="breadcrumb" style="font-size: 18px; margin-top: 10px;">Home <span style="margin: 0 10px; color: var(--accent);">/</span> Amenities</div>
+    </div>
+  </header>
+
+  <!-- Amenities Tabs -->
+  <section class="section">
+    <div class="container">
+      <div class="tabs fade-in-up">
+        <button class="tab-btn active" data-target="tab-living">Living Spaces</button>
+        <button class="tab-btn" data-target="tab-food">Food & Dining</button>
+        <button class="tab-btn" data-target="tab-safety">Safety & Security</button>
+        <button class="tab-btn" data-target="tab-wellness">Wellness</button>
+        <button class="tab-btn" data-target="tab-services">Value Services</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div id="tab-living" class="tab-panel active">
+        <div class="am-grid">
+          <div class="am-card"><i class="fas fa-wifi"></i><h3>High-Speed WiFi</h3><p>Seamless internet across the entire premises.</p></div>
+          <div class="am-card"><i class="fas fa-snowflake"></i><h3>AC & Ventilation</h3><p>Climate controlled rooms for maximum comfort.</p></div>
+          <div class="am-card"><i class="fas fa-couch"></i><h3>Premium Furniture</h3><p>Ergonomic study desks, comfortable beds.</p></div>
+          <div class="am-card"><i class="fas fa-plug"></i><h3>Power Backup</h3><p>24x7 Uninterrupted power supply via generator.</p></div>
+        </div>
+      </div>
+
+      <div id="tab-food" class="tab-panel">
+        <div class="am-grid">
+          <div class="am-card"><i class="fas fa-utensils"></i><h3>4 Meals a Day</h3><p>Breakfast, Lunch, Evening Snacks, and Dinner.</p></div>
+          <div class="am-card"><i class="fas fa-concierge-bell"></i><h3>Varied Menu</h3><p>Rotational menu set by nutritionists.</p></div>
+          <div class="am-card"><i class="fas fa-blender"></i><h3>Self-Pantry</h3><p>Access to microwaves and induction stoves.</p></div>
+          <div class="am-card"><i class="fas fa-tint"></i><h3>RO Water</h3><p>Purified drinking water on every floor.</p></div>
+        </div>
+      </div>
+
+      <div id="tab-safety" class="tab-panel">
+        <div class="am-grid">
+          <div class="am-card"><i class="fas fa-video"></i><h3>CCTV Surveillance</h3><p>Monitoring of all common areas and corridors.</p></div>
+          <div class="am-card"><i class="fas fa-user-shield"></i><h3>24/7 Guards</h3><p>Professional security personnel round the clock.</p></div>
+          <div class="am-card"><i class="fas fa-fingerprint"></i><h3>Biometric Entry</h3><p>Secure door access for registered residents.</p></div>
+          <div class="am-card"><i class="fas fa-fire-extinguisher"></i><h3>Fire Safety</h3><p>Extinguishers and alarms meeting fire safety standards.</p></div>
+        </div>
+      </div>
+
+      <div id="tab-wellness" class="tab-panel">
+        <div class="am-grid">
+          <div class="am-card"><i class="fas fa-dumbbell"></i><h3>Gym Area</h3><p>Equipped fitness space for residents.</p></div>
+          <div class="am-card"><i class="fas fa-table-tennis"></i><h3>Recreation Room</h3><p>Indoor games like Table Tennis, Carrom, Chess.</p></div>
+          <div class="am-card"><i class="fas fa-tree"></i><h3>Lush Garden</h3><p>Outdoor sitting area for fresh air.</p></div>
+          <div class="am-card"><i class="fas fa-tv"></i><h3>Common Lounge</h3><p>Large TV and seating for community time.</p></div>
+        </div>
+      </div>
+
+      <div id="tab-services" class="tab-panel">
+        <div class="am-grid">
+          <div class="am-card"><i class="fas fa-tshirt"></i><h3>Laundry</h3><p>In-house washing machines and ironing facility.</p></div>
+          <div class="am-card"><i class="fas fa-broom"></i><h3>Housekeeping</h3><p>Daily cleaning of rooms and bathrooms.</p></div>
+          <div class="am-card"><i class="fas fa-tools"></i><h3>Maintenance</h3><p>Quick resolution for plumbing or electrical issues.</p></div>
+          <div class="am-card"><i class="fas fa-car"></i><h3>Parking</h3><p>Safe and dedicated two-wheeler/car parking.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety Highlight Section -->
+  <section class="safety-section">
+    <div class="container text-center">
+      <span class="section-label" style="color: var(--gold);">Priority Number One</span>
+      <h2 class="section-title fade-in-up" style="margin-bottom: 50px;">Uncompromising Safety</h2>
+      
+      <div class="safety-grid">
+        <div class="safe-card zoom-in">
+          <i class="fas fa-shield-alt"></i>
+          <h3 style="color: white; margin-bottom: 12px;">Secure Perimeter</h3>
+          <p style="color: #A0AEC0;">High compound walls with electric fencing and guarded gates.</p>
+        </div>
+        <div class="safe-card zoom-in" style="animation-delay: 0.1s">
+          <i class="fas fa-fingerprint"></i>
+          <h3 style="color: white; margin-bottom: 12px;">Digital Locks</h3>
+          <p style="color: #A0AEC0;">Biometric or RFID keycard access to all residential wings.</p>
+        </div>
+        <div class="safe-card zoom-in" style="animation-delay: 0.2s">
+          <i class="fas fa-clipboard-check"></i>
+          <h3 style="color: white; margin-bottom: 12px;">Visitor Management</h3>
+          <p style="color: #A0AEC0;">Strict digital logging and verification of all external guests.</p>
+        </div>
+        <div class="safe-card zoom-in" style="animation-delay: 0.3s">
+          <i class="fas fa-heartbeat"></i>
+          <h3 style="color: white; margin-bottom: 12px;">Medical Tie-ups</h3>
+          <p style="color: #A0AEC0;">Partnership with nearby hospitals for emergency response.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily Schedule -->
+  <section class="section" style="background: var(--bg-color);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">A Day in the Life</span>
+        <h2 class="section-title fade-in-up">Daily Hostel Routine</h2>
+      </div>
+
+      <div class="timeline" style="margin-top: 60px;">
+        <div class="tl-item tl-left fade-in-right">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">07:00 AM - 09:30 AM</h3>
+            <h4 style="margin-bottom: 8px;">Nutritious Breakfast</h4>
+            <p style="color: var(--text-light);">Start your day right with a hot, varied breakfast spread in the dining hall.</p>
+          </div>
+        </div>
+        <div class="tl-item tl-right fade-in-left" style="animation-delay: 0.1s">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">10:00 AM - 02:00 PM</h3>
+            <h4 style="margin-bottom: 8px;">Housekeeping & Maintenance</h4>
+            <p style="color: var(--text-light);">Our staff cleans all rooms, bathrooms, and corridors during college/working hours.</p>
+          </div>
+        </div>
+        <div class="tl-item tl-left fade-in-right" style="animation-delay: 0.2s">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">12:30 PM - 02:30 PM</h3>
+            <h4 style="margin-bottom: 8px;">Lunch Service</h4>
+            <p style="color: var(--text-light);">Freshly cooked, hygienic lunch is served. Packed lunch option is available upon request.</p>
+          </div>
+        </div>
+        <div class="tl-item tl-right fade-in-left" style="animation-delay: 0.3s">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">04:30 PM - 06:00 PM</h3>
+            <h4 style="margin-bottom: 8px;">Evening Snacks & Tea</h4>
+            <p style="color: var(--text-light);">Recharge after a long day with tea/coffee and light snacks in the lounge area.</p>
+          </div>
+        </div>
+        <div class="tl-item tl-left fade-in-right" style="animation-delay: 0.4s">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">08:00 PM - 10:00 PM</h3>
+            <h4 style="margin-bottom: 8px;">Dinner Buffet</h4>
+            <p style="color: var(--text-light);">Enjoy a hearty dinner with friends. The menu changes daily to keep it exciting.</p>
+          </div>
+        </div>
+        <div class="tl-item tl-right fade-in-left" style="animation-delay: 0.5s">
+          <div class="tl-content">
+            <h3 style="color: var(--accent); margin-bottom: 8px;">10:30 PM Onwards</h3>
+            <h4 style="margin-bottom: 8px;">Quiet Hours</h4>
+            <p style="color: var(--text-light);">Main gates close and quiet hours begin to ensure a peaceful sleep environment for everyone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">...</footer>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel</div>
+          <p>Premium living spaces designed for comfort, security, and community. Experience the best in class accommodation.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Pricing</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html">Hotel Management</a></li>
+            <li><a href="courses.html">Diploma Courses</a></li>
+            <li><a href="courses.html">Short Term Certifications</a></li>
+            <li><a href="courses.html">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Education Hub, Tech City, State - 400001</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> info@Riya'shostel.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Riya's Hostel. Designed with ❤️ for Riya's Hostel.
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="wa-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms & Pricing | Riya's Hostel</title>
+  <meta name="description" content="View our premium single, double, and triple occupancy rooms. Transparent pricing packages.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-hero">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="rooms.html" class="btn btn-primary" style="padding: 10px 24px;">Book Now</a>
+      </div>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <button class="close-btn"><i class="fas fa-times"></i></button>
+    <div class="nav-links" style="display: flex;">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms & Pricing</a>
+      <a href="amenities.html">Amenities</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- Page Hero -->
+  <header class="page-hero" style="position: relative; overflow: hidden;">
+    <div class="bg-shape bg-shape-1" style="background: var(--gold); top: -20%; opacity: 0.4;"></div>
+    <div class="bg-shape bg-shape-3" style="left: 70%; opacity: 0.4;"></div>
+    <div class="container fade-in-up" style="position: relative; z-index: 2;">
+      <h1 style="font-size: 64px;">Our <span class="gradient-text">Rooms</span></h1>
+      <div class="breadcrumb" style="font-size: 18px; margin-top: 10px;">Home <span style="margin: 0 10px; color: var(--accent);">/</span> Rooms & Pricing</div>
+    </div>
+  </header>
+
+  <!-- Pricing & Rooms -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center fade-in-up">
+        <h2 class="section-title">Select Your Plan</h2>
+        <div class="pricing-toggle">
+          <span style="font-weight: 600;">Monthly</span>
+          <div class="toggle-switch">
+            <div class="toggle-ball"></div>
+          </div>
+          <span style="font-weight: 600;">Yearly <span class="save-badge">Save 11%</span></span>
+        </div>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Room 1 -->
+        <div class="room-detail-card zoom-in">
+          <div class="room-badge badge-popular">Most Popular</div>
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Single Occupancy</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹8,000<span>/mo</span></span>
+              <span class="price-yearly" style="display:none;">₹85,000<span>/yr</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> Private room</li>
+              <li><i class="fas fa-check"></i> Attached bathroom</li>
+              <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+              <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+              <li><i class="fas fa-broom"></i> Daily housekeeping</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;"><i class="fas fa-bed"></i> Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-detail-card zoom-in" style="animation-delay: 0.1s">
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.unsplash.com/photo-1595521624992-48a59aef95e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Double Sharing</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹5,500<span>/mo per person</span></span>
+              <span class="price-yearly" style="display:none;">₹60,000<span>/yr per person</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> 2 Individual beds</li>
+              <li><i class="fas fa-check"></i> Shared bathroom (Between 2)</li>
+              <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+              <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+              <li><i class="fas fa-broom"></i> Daily housekeeping</li>
+            </ul>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%;"><i class="fas fa-user-friends"></i> Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-detail-card zoom-in" style="animation-delay: 0.2s">
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Triple Sharing</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹4,000<span>/mo per person</span></span>
+              <span class="price-yearly" style="display:none;">₹42,000<span>/yr per person</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> 3 Beds Budget Friendly</li>
+              <li><i class="fas fa-check"></i> Common bathroom</li>
+              <li><i class="fas fa-fan"></i> Ceiling Fan (Non-AC)</li>
+              <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+              <li><i class="fas fa-broom"></i> Weekly housekeeping</li>
+            </ul>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%;"><i class="fas fa-users"></i> Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Room 4 (NEW) -->
+        <div class="room-detail-card zoom-in" style="animation-delay: 0.3s">
+          <div class="room-badge badge-popular" style="background: #10B981;">Budget Deals</div>
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Quad Dormitory</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹3,000<span>/mo per person</span></span>
+              <span class="price-yearly" style="display:none;">₹32,000<span>/yr per person</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> 4 Bunk Beds layout</li>
+              <li><i class="fas fa-check"></i> Common restroom blocks</li>
+              <li><i class="fas fa-fan"></i> Well Ventilated</li>
+              <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+              <li><i class="fas fa-shield-alt"></i> Personal Lockers</li>
+            </ul>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%;"><i class="fas fa-user-friends"></i> Book This Room</a>
+          </div>
+        </div>
+
+        <!-- Room 5 (NEW) -->
+        <div class="room-detail-card zoom-in" style="animation-delay: 0.4s">
+          <div class="room-badge badge-premium" style="background: #8B5CF6; color: white;">Executive</div>
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.trvl-media.com/lodging/123000000/122170000/122163200/122163165/4269f23f.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Executive Studio</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹15,000<span>/mo</span></span>
+              <span class="price-yearly" style="display:none;">₹160,000<span>/yr</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> King bed & Sofa</li>
+              <li><i class="fas fa-check"></i> Private luxury bath</li>
+              <li><i class="fas fa-utensils"></i> Personal Kitchenette</li>
+              <li><i class="fas fa-tv"></i> Smart TV setup</li>
+              <li><i class="fas fa-broom"></i> Daily premium housekeeping</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;"><i class="fas fa-star"></i> Book Executive Room</a>
+          </div>
+        </div>
+
+        <!-- Room 6 (Deluxe originally) -->
+        <div class="room-detail-card zoom-in" style="animation-delay: 0.5s">
+          <div class="room-badge badge-premium">Premium</div>
+          <div class="rdc-img-wrap"><div class="rdc-img" style="background-image: url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div></div>
+          <div class="rdc-content">
+            <h3 class="rdc-title">Deluxe Suite</h3>
+            <div class="rdc-price">
+              <span class="price-monthly">₹12,000<span>/mo</span></span>
+              <span class="price-yearly" style="display:none;">₹130,000<span>/yr</span></span>
+            </div>
+            <ul class="rdc-features">
+              <li><i class="fas fa-check"></i> Large bed & Sitting area</li>
+              <li><i class="fas fa-check"></i> Private luxury bath</li>
+              <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+              <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+              <li><i class="fas fa-broom"></i> Daily housekeeping</li>
+            </ul>
+            <a href="contact.html" class="btn btn-dark" style="width: 100%;"><i class="fas fa-crown"></i> Book Deluxe Room</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Included Features Checklist -->
+  <section class="section" style="background: var(--bg-color);">
+    <div class="container text-center">
+      <h2 class="section-title fade-in-up">What's Included in Every Stay?</h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; font-weight: 500; margin-top: 30px;">
+        <span class="btn btn-secondary" style="border: 1px solid #CBD5E1; color: var(--text-primary); cursor: default; background: white;"><i class="fas fa-utensils" style="color:var(--accent);"></i> 3 Meals/Day</span>
+        <span class="btn btn-secondary" style="border: 1px solid #CBD5E1; color: var(--text-primary); cursor: default; background: white;"><i class="fas fa-wifi" style="color:var(--accent);"></i> High-Speed WiFi</span>
+        <span class="btn btn-secondary" style="border: 1px solid #CBD5E1; color: var(--text-primary); cursor: default; background: white;"><i class="fas fa-bolt" style="color:var(--accent);"></i> Electricity bill</span>
+        <span class="btn btn-secondary" style="border: 1px solid #CBD5E1; color: var(--text-primary); cursor: default; background: white;"><i class="fas fa-tint" style="color:var(--accent);"></i> Water Supply</span>
+        <span class="btn btn-secondary" style="border: 1px solid #CBD5E1; color: var(--text-primary); cursor: default; background: white;"><i class="fas fa-shield-alt" style="color:var(--accent);"></i> 24/7 Security</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center fade-in-up">Compare Rooms</h2>
+      <div class="table-wrapper fade-in-up" style="margin-top: 40px; border-radius: var(--border-radius); box-shadow: 0 10px 30px rgba(0,0,0,0.05); overflow: hidden;">
+        <table class="comparison-table" style="min-width: 800px;">
+          <thead>
+            <tr>
+              <th>Features</th>
+              <th>Quad Dorm</th>
+              <th>Triple</th>
+              <th>Double</th>
+              <th>Single Occupancy</th>
+              <th>Deluxe Suite</th>
+              <th style="background: var(--gold); color: var(--primary);">Exec Studio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Occupancy</td>
+              <td>4 Persons</td>
+              <td>3 Persons</td>
+              <td>2 Persons</td>
+              <td>1 Person</td>
+              <td>1 or 2 Persons</td>
+              <td>1 or 2 Persons</td>
+            </tr>
+            <tr>
+              <td>Bathroom</td>
+              <td>Common</td>
+              <td>Common</td>
+              <td>Shared (Between 2)</td>
+              <td>Attached</td>
+              <td>Attached Premium</td>
+              <td>Attached Luxury</td>
+            </tr>
+            <tr>
+              <td>AC Available</td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-check" style="color:#25D366"></i></td>
+              <td><i class="fas fa-check" style="color:#25D366"></i></td>
+              <td><i class="fas fa-check" style="color:#25D366"></i></td>
+              <td><i class="fas fa-check" style="color:#25D366"></i></td>
+            </tr>
+            <tr>
+              <td>Study Setup</td>
+              <td>Common Room</td>
+              <td>Common Room</td>
+              <td>Dedicated Space</td>
+              <td>Private Desk</td>
+              <td>Executive Desk</td>
+              <td>Private Desks</td>
+            </tr>
+            <tr>
+              <td>Kitchenette</td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-times" style="color:#E94560"></i></td>
+              <td><i class="fas fa-check" style="color:#25D366"></i></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Same as index) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel</div>
+          <p>Premium living spaces designed for comfort, security, and community. Experience the best in class accommodation.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Pricing</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html">Hotel Management</a></li>
+            <li><a href="courses.html">Diploma Courses</a></li>
+            <li><a href="courses.html">Short Term Certifications</a></li>
+            <li><a href="courses.html">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Education Hub, Tech City, State - 400001</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> info@Riya'shostel.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Riya's Hostel. Designed with ❤️ for Riya's Hostel.
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="wa-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

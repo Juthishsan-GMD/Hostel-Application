@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Riya's Hostel</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-hero">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="rooms.html" class="btn btn-primary" style="padding: 10px 24px;">Book Now</a>
+      </div>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <button class="close-btn"><i class="fas fa-times"></i></button>
+    <div class="nav-links" style="display: flex;">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="amenities.html">Amenities</a>
+      <a href="courses.html">Courses</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <header class="page-hero">
+    <div class="container fade-in-up">
+      <h1>Our Space in Pictures</h1>
+      <div class="breadcrumb">Home / Gallery</div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <!-- Filters -->
+      <div class="filter-btns fade-in-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="rooms">Rooms</button>
+        <button class="filter-btn" data-filter="common">Common Areas</button>
+        <button class="filter-btn" data-filter="meals">Food & Meals</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-grid fade-in-up" id="gallery-container">
+        
+        <!-- Generate 16 placeholder images with Unsplash IDs -> picsum equivalent randoms -->
+
+        <!-- Room images -->
+        <div class="gallery-item" data-category="rooms">
+          <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Single Room">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Single Room</p></div>
+        </div>
+        
+        <div class="gallery-item" data-category="rooms">
+          <img src="https://images.unsplash.com/photo-1595521624992-48a59aef95e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Double Room">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Double Room</p></div>
+        </div>
+        
+        <div class="gallery-item" data-category="rooms">
+           <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Premium Suite">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Premium Suite</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="rooms">
+           <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Triple Sharing">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Triple Sharing</p></div>
+        </div>
+
+        <!-- Common areas -->
+        <div class="gallery-item" data-category="common">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Study Lounge">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Study Lounge</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="common">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Main Lobby">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Reception</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="common">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gym Area">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Fitness Center</p></div>
+        </div>
+        
+        <div class="gallery-item" data-category="common">
+          <img src="https://images.unsplash.com/photo-1571939228382-b2f2b585ce15?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Garden Area">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Outdoor Garden</p></div>
+        </div>
+
+        <!-- meals -->
+        <div class="gallery-item" data-category="meals">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dining Hall">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Dining Hall</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="meals">
+          <img src="https://images.unsplash.com/photo-1498837167922-41c53bbf95f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Food">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Nutritious Meals</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="meals">
+          <img src="https://images.unsplash.com/photo-1628198305096-74fcce0ebc5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Self Pantry">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Self Pantry</p></div>
+        </div>
+
+        <!-- events -->
+        <div class="gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Community Event">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Festival Celebration</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Group Study">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Group Projects</p></div>
+        </div>
+
+        <div class="gallery-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Movie Night">
+          <div class="gallery-overlay"><i class="fas fa-search-plus" style="font-size:30px"></i><p style="margin-top:10px">Weekend Movie Night</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox DOM -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close"><i class="fas fa-times"></i></button>
+    <button class="lb-prev"><i class="fas fa-chevron-left"></i></button>
+    <img src="" id="lb-img" alt="Fullscreen Image">
+    <button class="lb-next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo"><i class="fas fa-crown" style="color: var(--gold);"></i> Riya's Hostel</div>
+          <p>Premium living spaces designed for comfort, security, and community. Experience the best in class accommodation.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Pricing</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html">Hotel Management</a></li>
+            <li><a href="courses.html">Diploma Courses</a></li>
+            <li><a href="courses.html">Short Term Certifications</a></li>
+            <li><a href="courses.html">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Education Hub, Tech City, State - 400001</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> info@Riya'shostel.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Riya's Hostel. Designed with ❤️ for Riya's Hostel.
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="wa-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
